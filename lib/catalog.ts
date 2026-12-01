@@ -1,3 +1,5 @@
+import { CSB_BOTANICALS } from "./csb-botanicals.ts";
+
 export type IngredientPreset = {
   name: string;
   category: string;
@@ -25,7 +27,13 @@ export const NUTRIENT_LEVELS = ["Low", "Low–Medium", "Medium", "Medium–High"
 export const YEAST_TYPES = ["Wine", "Champagne", "Mead", "Cider", "Ale", "Baking", "Other"];
 
 export const FERMENTABLES: IngredientPreset[] = [
+  ...CSB_BOTANICALS,
+  {name:"Wine Tannin",category:"Brewing Additives",unit:"g",ppg:0,sugar:0,note:"Tannin adjustment; use product directions. No modeled fermentable sugar at normal recipe doses."},
+  {name:"Pectic Enzyme",category:"Brewing Additives",unit:"g",ppg:0,sugar:0,note:"Pectin breakdown; use product directions. No modeled fermentable sugar at normal recipe doses."},
+  {name:"Acid Blend",category:"Brewing Additives",unit:"g",ppg:0,sugar:0,note:"Acidity adjustment; measure and dose to taste/product directions. No modeled fermentable sugar."},
+  {name:"Fermaid O",category:"Brewing Additives",unit:"g",ppg:0,sugar:0,note:"Yeast nutrient; follow an appropriate nutrient plan. No modeled fermentable sugar at normal recipe doses."},
   {name:"Wildflower Honey",category:"Honey",unit:"lb",ppg:35,sugar:82,note:"Floral, variable",density:11.9},
+  {name:"Caramelized Honey (Bochet)",category:"Honey",unit:"lb",ppg:35,sugar:82,note:"Planning estimate only: 35 PPG, 82% sugar and 11.9 lb/gal density use ordinary-honey defaults, not measured caramelized-honey values. Weigh the cooled honey used, then verify OG after dilution; adjust values from your batch. Weight measurement preferred.",density:11.9},
   {name:"Clover Honey",category:"Honey",unit:"lb",ppg:35,sugar:82,note:"Mild, clean",density:11.9},
   {name:"Orange Blossom Honey",category:"Honey",unit:"lb",ppg:35,sugar:82,note:"Citrus and floral",density:11.9},
   {name:"Buckwheat Honey",category:"Honey",unit:"lb",ppg:35,sugar:82,note:"Dark, earthy, bold",density:11.9},
@@ -56,6 +64,7 @@ export const FERMENTABLES: IngredientPreset[] = [
   {name:"Cherries",category:"Fruit",unit:"lb",ppg:3.5,sugar:4,note:"Variable; verify after crushing",density:5.4},
   {name:"Raisins",category:"Adjunct",unit:"lb",ppg:30,sugar:59,note:"Body and dried-fruit character",density:5.8},
   {name:"Oak Cubes",category:"Adjunct",unit:"oz",ppg:0,sugar:0,note:"Non-fermentable; structure and oak flavor"},
+  {name:"Toasted Oak Cubes",category:"Flavoring",unit:"oz",ppg:0,sugar:0,note:"Oak flavor, aroma and tannin; record wood species and toast level in batch notes. No modeled fermentable sugar."},
   {name:"Vanilla Bean",category:"Adjunct",unit:"each",ppg:0,sugar:0,note:"Non-fermentable; vanilla aroma"},
   {name:"Cinnamon Stick",category:"Adjunct",unit:"each",ppg:0,sugar:0,note:"Non-fermentable; spice"},
   {name:"Cacao Nibs",category:"Adjunct",unit:"oz",ppg:0,sugar:0,note:"Non-fermentable; chocolate aroma"},

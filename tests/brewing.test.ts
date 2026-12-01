@@ -3,6 +3,10 @@ import test from "node:test";
 
 import {
   calculateAbv,
+  brixToSpecificGravity,
+  specificGravityToBrix,
+  suggestedStartingGravity,
+  FINISH_TARGETS,
   calculateOriginalGravity,
   calculateScaleFactor,
   checkIngredient,
@@ -25,6 +29,29 @@ const closeTo = (actual: number, expected: number, tolerance = 0.00001) => {
     `expected ${actual} to be within ${tolerance} of ${expected}`,
   );
 };
+
+test("converts a known Brix value and inverts the same approximation", () => {
+  closeTo(brixToSpecificGravity(20)!, 1.08298445793);
+  assert.equal(brixToSpecificGravity(0), 1);
+  for (const brix of [0, 5, 12, 20, 30, 40, 50]) {
+    closeTo(specificGravityToBrix(brixToSpecificGravity(brix)!)!, brix, 1e-10);
+  }
+});
+
+test("rejects unsupported Brix and SG rather than returning misleading values", () => {
+  for (const brix of [-1, 51, NaN, Infinity]) assert.equal(brixToSpecificGravity(brix), null);
+  for (const sg of [0.990, 1.3, NaN, Infinity]) assert.equal(specificGravityToBrix(sg), null);
+});
+
+test("suggests starting gravity from both desired finish and target alcohol", () => {
+  for (const finish of FINISH_TARGETS) {
+    const og = suggestedStartingGravity(12, finish.fg)!;
+    closeTo(calculateAbv(og, finish.fg), 12);
+  }
+  assert.ok(suggestedStartingGravity(12, 1.020)! > suggestedStartingGravity(12, 0.998)!);
+  for (const abv of [-1, 26, NaN, Infinity]) assert.equal(suggestedStartingGravity(abv, 1.010), null);
+  for (const fg of [0.9, 1.2, NaN, Infinity]) assert.equal(suggestedStartingGravity(12, fg), null);
+});
 
 test("calculates original gravity and excludes finish additions", () => {
   const ingredients: BrewingIngredient[] = [

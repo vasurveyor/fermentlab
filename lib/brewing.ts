@@ -101,6 +101,38 @@ export const calculateOriginalGravity = (
 export const calculateAbv = (originalGravity: number, finalGravity: number) =>
   Math.max(0, (originalGravity - finalGravity) * 131.25);
 
+/** Approximate unfermented sucrose-solution conversion; not alcohol correction.
+ * Source: https://www.brewersfriend.com/brix-converter/
+ * Use the algebraic inverse for consistent round trips, without display rounding.
+ */
+export const MAX_CONVERSION_BRIX = 50;
+export const brixToSpecificGravity = (brix: number): number | null =>
+  Number.isFinite(brix) && brix >= 0 && brix <= MAX_CONVERSION_BRIX
+    ? 1 + brix / (258.6 - (brix / 258.2) * 227.1)
+    : null;
+
+export const specificGravityToBrix = (sg: number): number | null => {
+  const maxSg = brixToSpecificGravity(MAX_CONVERSION_BRIX)!;
+  if (!Number.isFinite(sg) || sg < 1 || sg > maxSg) return null;
+  const delta = sg - 1;
+  return delta * 258.6 / (1 + delta * 227.1 / 258.2);
+};
+
+/** Flavor starting points, not guaranteed fermentation endpoints. */
+export const FINISH_TARGETS = [
+  { value: "dry", label: "Dry", fg: 0.998 },
+  { value: "semi-sweet", label: "Semi-sweet", fg: 1.010 },
+  { value: "sweet", label: "Sweet", fg: 1.020 },
+] as const;
+
+/** Inverts the existing ABV estimate, assuming the selected target FG is achieved. */
+export const suggestedStartingGravity = (targetAbv: number, targetFg: number): number | null => {
+  if (!Number.isFinite(targetAbv) || targetAbv < 0 || targetAbv > 25 ||
+      !Number.isFinite(targetFg) || targetFg < 0.980 || targetFg > 1.100) return null;
+  const og = targetFg + targetAbv / 131.25;
+  return og >= 1 ? og : null;
+};
+
 export const calculateScaleFactor = (
   targetVolumeGallons: number,
   sourceVolumeGallons: number,

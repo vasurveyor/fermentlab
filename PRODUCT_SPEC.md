@@ -1,20 +1,21 @@
-# FermentLab MVP product spec
+# FermentLab product scope
 
-FermentLab is a mobile-first workspace for home mead, cider, and wine makers. It replaces scattered notes and calculators with one reliable path from recipe idea to fermentation record.
+FermentLab is a mobile-first workspace for home mead, cider, cyser, fruit wine, and country wine makers.
 
-## V1 outcomes
-- Build and save recipes with Primary, Secondary, and Finish additions, including fermentable sugar percentage and gravity contribution.
-- Calculate OG, ABV, and honey additions deterministically in code.
-- Scale recipes and switch displays between US and metric units.
-- Log gravity, temperature, additions, and notes against a batch.
-- Ask an AI Brewer questions using open recipe and batch context. AI explains and suggests; it never owns brewing math.
-- Estimate an ABV range and active-fermentation window from OG, target FG uncertainty, yeast tolerance, and gravity load.
+## Current features
 
-## Primary flow
-Open Recipe Builder → enter fermentables and targets → review live numbers → save recipe → log a batch → ask for contextual guidance.
+- Build, save, and scale recipes with Primary, Secondary, and Finish additions.
+- Estimate original gravity, final gravity, ABV, honey additions, and fermentation ranges with deterministic code.
+- Set a dry, semi-sweet, or sweet target finish and use a target ABV to estimate starting gravity.
+- Convert pre-fermentation Brix and specific gravity readings (0–50 °Bx). Alcohol-corrected refractometer readings after fermentation begins are outside this converter.
+- Log gravity, temperature, additions, and notes for batches.
+- Maintain a personal pantry of ingredients, yeast, quantities, and lot notes. Compare stock against saved recipes, including finishing additions, and see shortages. Matches use exact ingredient names; the app does not infer substitutions or deduct stock.
+- Use the ingredient and yeast library, including custom entries and brewing additions such as pectic enzyme, acid blend, Fermaid O, wine tannin, toasted oak, and caramelized honey (Bochet).
+- Review and import recipe-card adaptations from the CSB Recipe Box data. Source cards retain their links and notes; they are not transcript-verified or proof of a tested recipe.
+- Save recipes, batch logs, pantry stock, and custom library entries in browser storage on the current device.
 
-## Scope
-V1 prioritizes mead, cider, fruit wine, and country wine. Beer-specific mash, hop, color, and bitterness calculations are deferred. Inventory, reminders, nutrient schedules, PDF export, Recipe Doctor, accounts, cloud sync, and subscriptions are future modules.
+## Current limits and future work
 
-## Acceptance criteria
-Phone and desktop layouts are usable; calculations update immediately; saved recipes and batch logs survive reload on the same device; unit switching preserves canonical quantities; Brewer responses include the current recipe context.
+The current version does not provide customer accounts, cloud storage, or cross-device synchronization. Users should export or otherwise preserve important information before clearing browser data. Account-backed storage, automatic backups, and billing can be added as separate future work.
+
+Beer-specific mash, hop, color, and bitterness calculations are deferred. Subscriptions, reminders, nutrient schedules, and PDF export are also future work.

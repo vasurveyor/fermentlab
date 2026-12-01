@@ -60,3 +60,11 @@ FermentLab uses React, TypeScript, Next.js-compatible Vinext, Tailwind CSS, and 
 ## Hosting on GitHub Pages
 
 The app is client-only, so `npm run build:pages` makes a static copy in `dist-pages/` (config in `vite.pages.config.ts`, entry in `static/`). The `Deploy to GitHub Pages` workflow publishes it on every push to `main`. In the repo, set Settings > Pages > Source to "GitHub Actions".
+
+## Pantry and CSB imports
+
+The Pantry tab stores ingredient/yeast stock, quantities, and lot notes in the same browser as your recipes. Recipe suggestions compare saved recipes against stock, aggregate repeated additions (including finishing ingredients), and convert compatible US/metric units. Names and varieties must match exactly apart from case/spacing. Mass and volume are kept separate; no ingredient substitutions or stock deductions happen automatically. Yeast availability is shown separately, without assuming a required dose.
+
+The CSB recipes tab includes 268 source cards for mead, wine, and cider from the CSB Recipe Box catalog. These cards are not transcript-verified. Review every original line, map it to a catalog/custom ingredient or mark it reference-only, and confirm amount, unit, stage, final batch volume, yeast, and planning target FG. Mark duplicate US/metric lines reference-only to avoid double counting. Import saves a separately editable adaptation and preserves the original video link, source readings, all source lines, and import decisions. Reference-only ingredients do not enter gravity estimates or pantry matching. New recipes are experimental; source cards do not establish successful testing.
+
+Pantry stock is browser-local and does not sync across devices. Storage errors are displayed, and saving waits until existing browser data has loaded.

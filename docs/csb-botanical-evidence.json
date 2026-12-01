@@ -1,0 +1,600 @@
+{
+  "reviewed": "2026-11-16",
+  "source_repository": "vasurveyor/homebrews",
+  "source_commit": "3516d23996cf455e47e78cce559aec19fae13d00",
+  "source_path": "knowledge/videos/recipe-box.json",
+  "catalog_video_count": 302,
+  "minimum_distinct_recipe_videos": 2,
+  "note": "Curated botanical subset, not an exhaustive ingredient extraction. Count each video once; US/metric duplicates do not increase counts. Elderflower does not match elderberries; cloves does not match clover honey; ginger excludes sweetened preparations. No botanical dosage or safety validation is implied.",
+  "ingredients": [
+    {
+      "ingredient": "Elderflower",
+      "distinct_recipe_videos": 5,
+      "evidence_level": "recipe_box_card",
+      "matches": [
+        {
+          "video_id": "GCuS0L9DjlQ",
+          "title": "MIRUVOR: Elven Honey Wine from Lord of the Rings (Mead Recipe)",
+          "url": "https://www.youtube.com/watch?v=GCuS0L9DjlQ",
+          "ingredient_lines": [
+            "2 Tablespoons Elderflower"
+          ]
+        },
+        {
+          "video_id": "rd-hb9nPYCs",
+          "title": "Maiden's Mead - Derica's Contribution to the Triple Goddess Collaboration!",
+          "url": "https://www.youtube.com/watch?v=rd-hb9nPYCs",
+          "ingredient_lines": [
+            "1/3 Cup Dried Elderflower"
+          ]
+        },
+        {
+          "video_id": "unpjl4F36gg",
+          "title": "St Patrick's Day Mead - GREEN Mead?",
+          "url": "https://www.youtube.com/watch?v=unpjl4F36gg",
+          "ingredient_lines": [
+            "1 oz (28 grams) Dried Elderflower"
+          ]
+        },
+        {
+          "video_id": "XK5jGnWjp0A",
+          "title": "Authentic Traditional Irish Mead - Can we make One?",
+          "url": "https://www.youtube.com/watch?v=XK5jGnWjp0A",
+          "ingredient_lines": [
+            "1 oz (28 grams) Dried Elderflowers"
+          ]
+        },
+        {
+          "video_id": "RcTwHtSTzGc",
+          "title": "Shimmerwine: Making the Wine FIREFLY Never Explained",
+          "url": "https://www.youtube.com/watch?v=RcTwHtSTzGc",
+          "ingredient_lines": [
+            "3 Tablespoons Dried Elderflowers"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient": "Meadowsweet",
+      "distinct_recipe_videos": 2,
+      "evidence_level": "recipe_box_card",
+      "matches": [
+        {
+          "video_id": "GCuS0L9DjlQ",
+          "title": "MIRUVOR: Elven Honey Wine from Lord of the Rings (Mead Recipe)",
+          "url": "https://www.youtube.com/watch?v=GCuS0L9DjlQ",
+          "ingredient_lines": [
+            "2 Tablespoons Meadowsweet"
+          ]
+        },
+        {
+          "video_id": "jB_zrYOkZnk",
+          "title": "Easy Meadowsweet Mead Recipe- How to Make Mead with the ORIGINAL Mead Herb",
+          "url": "https://www.youtube.com/watch?v=jB_zrYOkZnk",
+          "ingredient_lines": [
+            "3/4 oz (21 grams) Meadowsweet (herb/flower mix)"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient": "Heather Tips",
+      "distinct_recipe_videos": 2,
+      "evidence_level": "recipe_box_card",
+      "matches": [
+        {
+          "video_id": "hDOgZk8tc8A",
+          "title": "How We Made Ikea Lingonberry Mead",
+          "url": "https://www.youtube.com/watch?v=hDOgZk8tc8A",
+          "ingredient_lines": [
+            "5 grams Heather Tips (steeped in the tea)"
+          ]
+        },
+        {
+          "video_id": "XK5jGnWjp0A",
+          "title": "Authentic Traditional Irish Mead - Can we make One?",
+          "url": "https://www.youtube.com/watch?v=XK5jGnWjp0A",
+          "ingredient_lines": [
+            "1/2 oz (14 grams) Heather Tips"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient": "Dried Rose Petals",
+      "distinct_recipe_videos": 3,
+      "evidence_level": "recipe_box_card",
+      "matches": [
+        {
+          "video_id": "GCuS0L9DjlQ",
+          "title": "MIRUVOR: Elven Honey Wine from Lord of the Rings (Mead Recipe)",
+          "url": "https://www.youtube.com/watch?v=GCuS0L9DjlQ",
+          "ingredient_lines": [
+            "5 Tablespoons Rose Petals"
+          ]
+        },
+        {
+          "video_id": "AgJoyoQwEng",
+          "title": "Rose Mead? How to Make a Rhodomel",
+          "url": "https://www.youtube.com/watch?v=AgJoyoQwEng",
+          "ingredient_lines": [
+            "1/2 oz dried rose petals"
+          ]
+        },
+        {
+          "video_id": "a4Fg0axDjjk",
+          "title": "Make Kilju that Tastes Like Hendrick's Gin? Homebrew Sugar Wine Flavored like Gin!",
+          "url": "https://www.youtube.com/watch?v=a4Fg0axDjjk",
+          "ingredient_lines": [
+            "3/4 oz dried Rose Petals"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient": "Fresh Mint",
+      "distinct_recipe_videos": 2,
+      "evidence_level": "recipe_box_card",
+      "matches": [
+        {
+          "video_id": "_ONh1xThs3k",
+          "title": "How to Make Mojito Kilju Wine - From Start to Drinking",
+          "url": "https://www.youtube.com/watch?v=_ONh1xThs3k",
+          "ingredient_lines": [
+            "1 1/2 oz Fresh Mint"
+          ]
+        },
+        {
+          "video_id": "BVYufjiC5dE",
+          "title": "Kilju Recipe - Sugar Wine - Making Mojito Kilju",
+          "url": "https://www.youtube.com/watch?v=BVYufjiC5dE",
+          "ingredient_lines": [
+            "1 1/2 oz Fresh Mint"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient": "Juniper Berries",
+      "distinct_recipe_videos": 3,
+      "evidence_level": "recipe_box_card",
+      "matches": [
+        {
+          "video_id": "AizQjVJfVMc",
+          "title": "Mead With Juniper Berries - From Start to Drinking!",
+          "url": "https://www.youtube.com/watch?v=AizQjVJfVMc",
+          "ingredient_lines": [
+            "1 oz (28 grams) Juniper Berries"
+          ]
+        },
+        {
+          "video_id": "YlLpx_0QHUU",
+          "title": "Mead with Juniper Berries - How to Make Mead at Home",
+          "url": "https://www.youtube.com/watch?v=YlLpx_0QHUU",
+          "ingredient_lines": [
+            "1 oz (28 grams) Juniper Berries"
+          ]
+        },
+        {
+          "video_id": "a4Fg0axDjjk",
+          "title": "Make Kilju that Tastes Like Hendrick's Gin? Homebrew Sugar Wine Flavored like Gin!",
+          "url": "https://www.youtube.com/watch?v=a4Fg0axDjjk",
+          "ingredient_lines": [
+            "2 oz Juniper Berries"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient": "Cloves",
+      "distinct_recipe_videos": 15,
+      "evidence_level": "recipe_box_card",
+      "matches": [
+        {
+          "video_id": "DloZqLA8ITs",
+          "title": "We Made MEAD from Canned Pumpkin... Should YOU?",
+          "url": "https://www.youtube.com/watch?v=DloZqLA8ITs",
+          "ingredient_lines": [
+            "3 Cloves"
+          ]
+        },
+        {
+          "video_id": "mK0d4ulSvrw",
+          "title": "Caramel Apple Bochet Mead -Start to One Year Tasting! (Bochet Cyser)",
+          "url": "https://www.youtube.com/watch?v=mK0d4ulSvrw",
+          "ingredient_lines": [
+            "1 clove"
+          ]
+        },
+        {
+          "video_id": "bGNbAdGDakA",
+          "title": "Holiday Cheers in a Glass - Our Fruit Cake Mead Masterpiece",
+          "url": "https://www.youtube.com/watch?v=bGNbAdGDakA",
+          "ingredient_lines": [
+            "2 Whole Cloves"
+          ]
+        },
+        {
+          "video_id": "YOgSjFJ2giY",
+          "title": "Skyrim Black Briar Mead - Elder Scrolls CookBook - Mostly",
+          "url": "https://www.youtube.com/watch?v=YOgSjFJ2giY",
+          "ingredient_lines": [
+            "2 Cloves"
+          ]
+        },
+        {
+          "video_id": "AizQjVJfVMc",
+          "title": "Mead With Juniper Berries - From Start to Drinking!",
+          "url": "https://www.youtube.com/watch?v=AizQjVJfVMc",
+          "ingredient_lines": [
+            "1 whole Clove"
+          ]
+        },
+        {
+          "video_id": "YlLpx_0QHUU",
+          "title": "Mead with Juniper Berries - How to Make Mead at Home",
+          "url": "https://www.youtube.com/watch?v=YlLpx_0QHUU",
+          "ingredient_lines": [
+            "1 whole Clove"
+          ]
+        },
+        {
+          "video_id": "vyR7-8i_bVU",
+          "title": "Caramel Apple Bochet - How to Make Mead",
+          "url": "https://www.youtube.com/watch?v=vyR7-8i_bVU",
+          "ingredient_lines": [
+            "1 Clove"
+          ]
+        },
+        {
+          "video_id": "oYUzoFc5Pck",
+          "title": "How to Make Metheglin Mead - Spiced Metheglin",
+          "url": "https://www.youtube.com/watch?v=oYUzoFc5Pck",
+          "ingredient_lines": [
+            "2 Cloves"
+          ]
+        },
+        {
+          "video_id": "_CIpwA3Bq3s",
+          "title": "How to Make Klingon Blood Wine from Start to DRINKING! (This video took over TWO YEARS to make!)",
+          "url": "https://www.youtube.com/watch?v=_CIpwA3Bq3s",
+          "ingredient_lines": [
+            "2 cloves"
+          ]
+        },
+        {
+          "video_id": "sFwuBdbWBfw",
+          "title": "How to Make Homemade Wine - PumpkinLESS Spiced Wine",
+          "url": "https://www.youtube.com/watch?v=sFwuBdbWBfw",
+          "ingredient_lines": [
+            "2 Cloves"
+          ]
+        },
+        {
+          "video_id": "5I60KwNXYxg",
+          "title": "Spiced Apple Wine Recipe - How to Make Apple Pie Wine at Home!",
+          "url": "https://www.youtube.com/watch?v=5I60KwNXYxg",
+          "ingredient_lines": [
+            "1 Clove"
+          ]
+        },
+        {
+          "video_id": "gNLcJCOkBvM",
+          "title": "How to make REAL Klingon Bloodwine! (not some silly cocktail)",
+          "url": "https://www.youtube.com/watch?v=gNLcJCOkBvM",
+          "ingredient_lines": [
+            "2 cloves"
+          ]
+        },
+        {
+          "video_id": "9AnyFiVm3Tg",
+          "title": "HOT Spiced Hard Cider for the Holidays!",
+          "url": "https://www.youtube.com/watch?v=9AnyFiVm3Tg",
+          "ingredient_lines": [
+            "2.5 Cloves"
+          ]
+        },
+        {
+          "video_id": "98XbiZCht9E",
+          "title": "How to make Chai Gruit - Spiced Ancient Beer",
+          "url": "https://www.youtube.com/watch?v=98XbiZCht9E",
+          "ingredient_lines": [
+            "3 whole cloves"
+          ]
+        },
+        {
+          "video_id": "ceiEwVwm0sI",
+          "title": "Call This Brew Whatever You Want, We Call it GROG!",
+          "url": "https://www.youtube.com/watch?v=ceiEwVwm0sI",
+          "ingredient_lines": [
+            "Whole cloves: 3"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient": "Allspice Berries",
+      "distinct_recipe_videos": 13,
+      "evidence_level": "recipe_box_card",
+      "matches": [
+        {
+          "video_id": "DloZqLA8ITs",
+          "title": "We Made MEAD from Canned Pumpkin... Should YOU?",
+          "url": "https://www.youtube.com/watch?v=DloZqLA8ITs",
+          "ingredient_lines": [
+            "20 Allspice Berries"
+          ]
+        },
+        {
+          "video_id": "mK0d4ulSvrw",
+          "title": "Caramel Apple Bochet Mead -Start to One Year Tasting! (Bochet Cyser)",
+          "url": "https://www.youtube.com/watch?v=mK0d4ulSvrw",
+          "ingredient_lines": [
+            "3 Allspice Berries"
+          ]
+        },
+        {
+          "video_id": "ORwhI5wi_zc",
+          "title": "Carrot Cake Mead - Was this a BAD idea?",
+          "url": "https://www.youtube.com/watch?v=ORwhI5wi_zc",
+          "ingredient_lines": [
+            "2 Tablespoons Allspice Berries"
+          ]
+        },
+        {
+          "video_id": "bGNbAdGDakA",
+          "title": "Holiday Cheers in a Glass - Our Fruit Cake Mead Masterpiece",
+          "url": "https://www.youtube.com/watch?v=bGNbAdGDakA",
+          "ingredient_lines": [
+            "10 Allspice Berries"
+          ]
+        },
+        {
+          "video_id": "6ITxlh3M95E",
+          "title": "Chai Mead - Tazo Teas Didn't See this Coming!",
+          "url": "https://www.youtube.com/watch?v=6ITxlh3M95E",
+          "ingredient_lines": [
+            "14 Allspice Berries"
+          ]
+        },
+        {
+          "video_id": "qzZZN2JkAuY",
+          "title": "Mace Mead - Not that Mace! - Make Mead from Mace",
+          "url": "https://www.youtube.com/watch?v=qzZZN2JkAuY",
+          "ingredient_lines": [
+            "20 Allspice Berries"
+          ]
+        },
+        {
+          "video_id": "vyR7-8i_bVU",
+          "title": "Caramel Apple Bochet - How to Make Mead",
+          "url": "https://www.youtube.com/watch?v=vyR7-8i_bVU",
+          "ingredient_lines": [
+            "3 Allspice Berries"
+          ]
+        },
+        {
+          "video_id": "oYUzoFc5Pck",
+          "title": "How to Make Metheglin Mead - Spiced Metheglin",
+          "url": "https://www.youtube.com/watch?v=oYUzoFc5Pck",
+          "ingredient_lines": [
+            "6 Allspice Berries"
+          ]
+        },
+        {
+          "video_id": "sFwuBdbWBfw",
+          "title": "How to Make Homemade Wine - PumpkinLESS Spiced Wine",
+          "url": "https://www.youtube.com/watch?v=sFwuBdbWBfw",
+          "ingredient_lines": [
+            "1.5 teaspoons Allspice Berries"
+          ]
+        },
+        {
+          "video_id": "5I60KwNXYxg",
+          "title": "Spiced Apple Wine Recipe - How to Make Apple Pie Wine at Home!",
+          "url": "https://www.youtube.com/watch?v=5I60KwNXYxg",
+          "ingredient_lines": [
+            "8 Allspice Berries"
+          ]
+        },
+        {
+          "video_id": "9AnyFiVm3Tg",
+          "title": "HOT Spiced Hard Cider for the Holidays!",
+          "url": "https://www.youtube.com/watch?v=9AnyFiVm3Tg",
+          "ingredient_lines": [
+            "2 Tablespoons Allspice Berries"
+          ]
+        },
+        {
+          "video_id": "98XbiZCht9E",
+          "title": "How to make Chai Gruit - Spiced Ancient Beer",
+          "url": "https://www.youtube.com/watch?v=98XbiZCht9E",
+          "ingredient_lines": [
+            "1 Tbsp allspice berries"
+          ]
+        },
+        {
+          "video_id": "ceiEwVwm0sI",
+          "title": "Call This Brew Whatever You Want, We Call it GROG!",
+          "url": "https://www.youtube.com/watch?v=ceiEwVwm0sI",
+          "ingredient_lines": [
+            "Whole allspice berries: 1 Tbsp / 15 mL"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient": "Cardamom Pods",
+      "distinct_recipe_videos": 5,
+      "evidence_level": "recipe_box_card",
+      "matches": [
+        {
+          "video_id": "DloZqLA8ITs",
+          "title": "We Made MEAD from Canned Pumpkin... Should YOU?",
+          "url": "https://www.youtube.com/watch?v=DloZqLA8ITs",
+          "ingredient_lines": [
+            "4 Cardamom Pods"
+          ]
+        },
+        {
+          "video_id": "FhJG6q74CA8",
+          "title": "The MEAD that Made Derica Sad: Jackfruit Mead",
+          "url": "https://www.youtube.com/watch?v=FhJG6q74CA8",
+          "ingredient_lines": [
+            "5 Cardamom Pods"
+          ]
+        },
+        {
+          "video_id": "sFwuBdbWBfw",
+          "title": "How to Make Homemade Wine - PumpkinLESS Spiced Wine",
+          "url": "https://www.youtube.com/watch?v=sFwuBdbWBfw",
+          "ingredient_lines": [
+            "2 Cardamom Pods (crushed)"
+          ]
+        },
+        {
+          "video_id": "9AnyFiVm3Tg",
+          "title": "HOT Spiced Hard Cider for the Holidays!",
+          "url": "https://www.youtube.com/watch?v=9AnyFiVm3Tg",
+          "ingredient_lines": [
+            "3 Cardamom Pods, cracked"
+          ]
+        },
+        {
+          "video_id": "98XbiZCht9E",
+          "title": "How to make Chai Gruit - Spiced Ancient Beer",
+          "url": "https://www.youtube.com/watch?v=98XbiZCht9E",
+          "ingredient_lines": [
+            "5 cardamom pods"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient": "Star Anise",
+      "distinct_recipe_videos": 3,
+      "evidence_level": "recipe_box_card",
+      "matches": [
+        {
+          "video_id": "_CIpwA3Bq3s",
+          "title": "How to Make Klingon Blood Wine from Start to DRINKING! (This video took over TWO YEARS to make!)",
+          "url": "https://www.youtube.com/watch?v=_CIpwA3Bq3s",
+          "ingredient_lines": [
+            "1 whole star anise"
+          ]
+        },
+        {
+          "video_id": "gNLcJCOkBvM",
+          "title": "How to make REAL Klingon Bloodwine! (not some silly cocktail)",
+          "url": "https://www.youtube.com/watch?v=gNLcJCOkBvM",
+          "ingredient_lines": [
+            "1 whole star anise"
+          ]
+        },
+        {
+          "video_id": "98XbiZCht9E",
+          "title": "How to make Chai Gruit - Spiced Ancient Beer",
+          "url": "https://www.youtube.com/watch?v=98XbiZCht9E",
+          "ingredient_lines": [
+            "2 whole star anise"
+          ]
+        }
+      ]
+    },
+    {
+      "ingredient": "Ginger",
+      "distinct_recipe_videos": 11,
+      "evidence_level": "recipe_box_card",
+      "matches": [
+        {
+          "video_id": "DloZqLA8ITs",
+          "title": "We Made MEAD from Canned Pumpkin... Should YOU?",
+          "url": "https://www.youtube.com/watch?v=DloZqLA8ITs",
+          "ingredient_lines": [
+            "1 inch piece Ginger"
+          ]
+        },
+        {
+          "video_id": "2jCfmr6bem4",
+          "title": "It’s Like Fireball, But Better (Because It’s Mead)",
+          "url": "https://www.youtube.com/watch?v=2jCfmr6bem4",
+          "ingredient_lines": [
+            "2 teaspoons grated Ginger"
+          ]
+        },
+        {
+          "video_id": "TueowhdIF1A",
+          "title": "Let's Make a Ginger Hydromel - Easy Session Mead for Summer!",
+          "url": "https://www.youtube.com/watch?v=TueowhdIF1A",
+          "ingredient_lines": [
+            "3 oz Ginger"
+          ]
+        },
+        {
+          "video_id": "82j-vXEKkc0",
+          "title": "Honningbrew Mead from The Elder Scrolls: The Official Cookbook",
+          "url": "https://www.youtube.com/watch?v=82j-vXEKkc0",
+          "ingredient_lines": [
+            "2 inches (5 cm) Ginger, peeled and thinly sliced"
+          ]
+        },
+        {
+          "video_id": "vQP5CkndsJo",
+          "title": "Welsh Metheglin Mead - Iechyd Da Med",
+          "url": "https://www.youtube.com/watch?v=vQP5CkndsJo",
+          "ingredient_lines": [
+            "1 oz Ginger (chopped)"
+          ]
+        },
+        {
+          "video_id": "2JAGMCN5xWA",
+          "title": "Homemade Honey Mead! Ginger Mead, Ginger Metheglin, Easy Recipe",
+          "url": "https://www.youtube.com/watch?v=2JAGMCN5xWA",
+          "ingredient_lines": [
+            "Fresh Ginger, peeled and chopped (a large hand; adjust to taste)"
+          ]
+        },
+        {
+          "video_id": "98XbiZCht9E",
+          "title": "How to make Chai Gruit - Spiced Ancient Beer",
+          "url": "https://www.youtube.com/watch?v=98XbiZCht9E",
+          "ingredient_lines": [
+            "2 oz (56 g) fresh ginger"
+          ]
+        },
+        {
+          "video_id": "HIB6d6aPPHw",
+          "title": "Ginger, Hibiscus and 6.5% Alcohol! Easy Hard Seltzer",
+          "url": "https://www.youtube.com/watch?v=HIB6d6aPPHw",
+          "ingredient_lines": [
+            "1.2 oz (35g) fresh ginger, chopped"
+          ]
+        },
+        {
+          "video_id": "JePoInOdaeg",
+          "title": "We made a BETTER Ginger Beer!",
+          "url": "https://www.youtube.com/watch?v=JePoInOdaeg",
+          "ingredient_lines": [
+            "1 hand of Ginger"
+          ]
+        },
+        {
+          "video_id": "CkRdcI3IyaE",
+          "title": "Ginger Beer - Homemade Fermented Ginger Beer - From Start to Drinking",
+          "url": "https://www.youtube.com/watch?v=CkRdcI3IyaE",
+          "ingredient_lines": [
+            "2 oz Grated Fresh Ginger"
+          ]
+        },
+        {
+          "video_id": "wbNKWkm65ro",
+          "title": "Ginger Beer - Make Homemade Ginger Beer! -Super Easy Recipe.",
+          "url": "https://www.youtube.com/watch?v=wbNKWkm65ro",
+          "ingredient_lines": [
+            "Ginger"
+          ]
+        }
+      ]
+    }
+  ]
+}
